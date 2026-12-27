@@ -1,4 +1,4 @@
-This license applies only to the original files python_usage.py, repo_map.py, runtime_inventory.py, scan_checkout.py and storage_inventory.py in the session-cleanup scripts folder. All other files keep LICENSE-UPSTREAM. Earlier releases keep their original MIT terms.
+This license applies to the original README.md, SECURITY.md and tests, and to these original files in skills/session-cleanup: SKILL.md, all references, and the scripts python_usage.py, repo_map.py, runtime_inventory.py, scan_checkout.py and storage_inventory.py. The upstream scanner agent_cleanup.py and any upstream material keep LICENSE-UPSTREAM. Earlier releases keep their original MIT terms.
 
 MIT NON-AI License
 
