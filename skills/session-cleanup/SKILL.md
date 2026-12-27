@@ -1,7 +1,7 @@
 ---
 name: session-cleanup
 description: Clean up after agent sessions. Audit running apps and processes, scratch files, build outputs, caches, worktrees, old backups, and redundant Git branches. Reuse private maps for the computer or a checkout. Check usage for redundant Mac apps, commands, packages, imports, or environments.
-license: MIT
+license: See LICENSE and LICENSE-UPSTREAM
 ---
 
 # Session Cleanup
