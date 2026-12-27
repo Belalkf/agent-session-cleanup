@@ -32,4 +32,4 @@ For feedback, use [GitHub issues](https://github.com/Belalkf/agent-session-clean
 
 ## License
 
-MIT. The original LuchasArie copyright and license are retained. The vendored scanner comes from [this upstream revision](https://github.com/luchasarie/agent-cleanup/tree/8f8d610937d0af4d603cfb589470fc48b59fc5bc). See [LICENSE](LICENSE).
+The five original helper scripts listed in [LICENSE](LICENSE) use MIT NON-AI. Earlier releases keep their MIT terms. Other files keep the [upstream MIT license](LICENSE-UPSTREAM), including the bundled scanner from [this upstream revision](https://github.com/luchasarie/agent-cleanup/tree/8f8d610937d0af4d603cfb589470fc48b59fc5bc). The [license template](LICENSE-TEMPLATE) keeps its author's notice.
